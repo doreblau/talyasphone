@@ -84,7 +84,7 @@ svg.l{fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;strok
 .geri{display:flex;align-items:center;gap:2px;color:var(--acc);font-size:17px;min-height:44px;padding-right:8px}
 .geri svg{width:24px;height:24px}
 .bas{font-size:34px;font-weight:700;letter-spacing:.2px;padding:0 16px 10px}
-.kay{flex:1;overflow:auto;overscroll-behavior:contain}
+.kay{flex:1;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
 .kay::-webkit-scrollbar{display:none}
 .ara{margin:0 16px 12px;height:38px;border-radius:12px;background:#FFFFFF14;display:flex;align-items:center;gap:6px;padding:0 10px;color:var(--ink2);font-size:17px}
 .ara svg{width:18px;height:18px}
@@ -738,7 +738,7 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
       <button class="wdm" data-git="saatapp" data-stg="dun" aria-label="Saat"><small>SAAT · İSTANBUL</small><span class="dmx" id="wdm"></span><em id="wdmt">21 ARALIK PZT</em></button>
       <button class="wft" data-git="galeri" aria-label="Fotoğraflar"><img src="img/g/m05.jpg" alt=""><span class="cip"><svg class="l" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Öne çıkan</span></button>
       <div class="wpi" aria-label="Pil"><span class="ust"><svg class="l" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span class="nik3" aria-hidden="true">%</span></span><b>iPhone</b><small id="wpiy">%62</small><span class="bar"><i id="wpii" style="width:62%"></i></span><em id="wpis"><svg class="l" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Şarj olmuyor</em></div>
-      <div class="wkk"><span class="av">A</span><b>Annem</b><small>Favori</small><span class="bt"><button data-wk="ara" aria-label="Annemi ara"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></button><button data-wk="msj" aria-label="Anneme mesaj"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v11H9l-5 4z"/></svg></button><button data-wk="vid" aria-label="Görüntülü ara"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 11l6-3v8l-6-3z"/></svg></button></span></div>
+      <div class="wkk"><span class="av" style="overflow:hidden"><img src="img/av_tati.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></span><b>Tati</b><small>Favori</small><span class="bt"><button data-wk="ara" aria-label="Tati'yi ara"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></button><button data-wk="msj" aria-label="Tati'ye mesaj"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v11H9l-5 4z"/></svg></button><button data-wk="vid" aria-label="Görüntülü ara"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 11l6-3v8l-6-3z"/></svg></button></span></div>
       <div class="wmz"><span class="yig" data-git="muzik"><img id="wmz3" alt=""><img id="wmz2" alt=""><img id="wmz1" alt=""></span><small id="wmzs">Hollow Night · Talya & Mavi</small><span class="pl"><button id="wmzo" aria-label="Çal"><svg viewBox="0 0 24 24" fill="currentColor" id="wmzi"><path d="M8 5l11 7-11 7z"/></svg></button><span class="r"><i id="wmzr"></i></span><button id="wmzn" aria-label="Sonraki"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 5h2v14h-2zM4 5v14l10-7z"/></svg></button></span></div>
     </div>
     <div class="grid" id="appler2"></div>
@@ -4935,7 +4935,7 @@ const dmCiz=()=>{const d=simdi(),t=iki(d.getHours())+iki(d.getMinutes());if(t===
  const g=$('wdm');g.style.gridTemplateColumns=`repeat(${cols.length},1fr)`;let h='';for(let y=0;y<7;y++)for(let x=0;x<cols.length;x++)h+=`<i class="${cols[x][y]?'y':''}"></i>`;g.innerHTML=h;
  $('wdmt').textContent=d.getDate()+' '+AYA[d.getMonth()].toLocaleUpperCase('tr')+' '+GUNK[d.getDay()].toLocaleUpperCase('tr')};
 setInterval(dmCiz,1000);dmCiz();
-document.querySelector('.wkk').addEventListener('click',e=>{const b=e.target.closest('[data-wk]');if(!b)return;const k=REH.find(r=>r.ad==='Annem');if(b.dataset.wk==='msj'){git('mesajlar');ac('anne');git('sohbet')}else ara({k,no:k.no})});
+document.querySelector('.wkk').addEventListener('click',e=>{const b=e.target.closest('[data-wk]');if(!b)return;const k=REH.find(r=>r.ad==='Tati');if(b.dataset.wk==='msj'){git('mesajlar');ac('mute');git('sohbet')}else ara({k,no:k.no})});
 const wmzG=()=>{const n=SARKI.length;$('wmz1').src=spK(si);$('wmz2').src=spK((si+1)%n);$('wmz3').src=spK((si+n-1)%n);$('wmzs').textContent=SARKI[si].ad+' · '+SARKI[si].san};
 $('wmzo').onclick=()=>{if(!A.src)sec(si);A.paused?A.play().catch(()=>{}):A.pause()};
 $('wmzn').onclick=()=>{sec(si+1,!A.paused);wmzG()};
