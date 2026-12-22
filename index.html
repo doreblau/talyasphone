@@ -682,6 +682,9 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 .gzn.yan{animation:gzy .4s}@keyframes gzy{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
 .gzt{display:grid;grid-template-columns:repeat(3,74px);gap:16px 22px;margin-top:22px}.gzt button{width:74px;height:74px;border-radius:50%;background:#FFFFFF1F;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:30px;font-weight:300;color:var(--ink)}.gzt .gzs{background:none;font-size:22px}
 .gzl{background:linear-gradient(160deg,#1B1B1D,#000);color:#F1EDE4;box-shadow:inset 0 0 0 .5px #FFFFFF26}
+.bal.ses.cal{flex-wrap:wrap;cursor:pointer}.bal.ses .sure{font-size:13px;color:rgba(244,240,232,.7);font-variant-numeric:tabular-nums}
+.bal.ses .dok{flex-basis:100%;font-size:13.5px;line-height:18px;color:rgba(244,240,232,.75);padding:2px 0 0 4px}
+.bal.ses.oyn .dal i{background:#F4F0E8}.bal.ses.oyn .oy{background:rgba(255,255,255,.3)}
 </style>
 </head>
 <body>
@@ -3068,7 +3071,9 @@ const SOHBET=[
 },
 {
 "k": "Mavi",
-"x": "Bitince ilk sen dinleyeceksin, söz vermiştim"
+"x": "Bitince ilk sen dinleyeceksin, söz vermiştim",
+"ses": "ses/vm_mavi18.mp3",
+"sure": "0:03"
 },
 {
 "k": "ben",
@@ -3539,7 +3544,9 @@ const SOHBET=[
 },
 {
 "k": "Tati",
-"x": "talya uyuyor musun"
+"x": "talya uyuyor musun",
+"ses": "ses/vm_tati3a.mp3",
+"sure": "0:02"
 },
 {
 "k": "ben",
@@ -3627,7 +3634,9 @@ const SOHBET=[
 },
 {
 "k": "Tati",
-"x": "talya o ses yüzünden bi saattir yorganın altındayım"
+"x": "talya o ses yüzünden bi saattir yorganın altındayım",
+"ses": "ses/vm_tati3b.mp3",
+"sure": "0:04"
 },
 {
 "k": "ben",
@@ -4733,11 +4742,9 @@ const SOHBET=[
 },
 {
 "k": "Tati",
-"x": "talya"
-},
-{
-"k": "Tati",
-"x": "kapına bi şey bıraktım. açma sakın. sabah aç"
+"x": "talya. kapına bi şey bıraktım. açma sakın. sabah aç",
+"ses": "ses/vm_tati14.mp3",
+"sure": "0:04"
 },
 {
 "k": "ben",
@@ -6614,7 +6621,9 @@ const SOHBET=[
 },
 {
 "k": "Karel",
-"x": "Kapına kahve bıraktım. Çalmadım."
+"x": "Kapına kahve bıraktım. Çalmadım.",
+"ses": "ses/vm_karel15.mp3",
+"sure": "0:03"
 },
 {
 "k": "ben",
@@ -9030,7 +9039,7 @@ const ac=id=>{const s=SOHBET.find(x=>x.id===id);$('sav').innerHTML=avH(s);$('sad
   const ben=m.k==='ben',grp=!ben&&s.alt,yeni=m.k!==onc;onc=m.k;
   const ad=grp&&yeni?`<div class="isim">${esc(m.k)}</div>`:'';
   const al=m.al?`<div class="alt${ben?' ben':''}"><b>${esc(m.al.k)}</b>${esc(m.al.x)}</div>`:'';
-  const ic=m.konum?`<div class="bal konum${ben?' ben':''}"><span class="har"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#E9D66B"/><circle cx="12" cy="10" r="2.6" fill="#1C1A10"/></svg></span><span class="kt">Konum</span></div>`:m.ses?`<div class="bal ses${ben?' ben':grp?' r-'+esc(m.k):''}"><span class="oy"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span><span class="dal">${'<i></i>'.repeat(22)}</span></div>`:m.foto?`<div class="bal foto${ben?' ben':''}">${typeof m.foto==='string'?`<button class="buy" data-b="img/${esc(m.foto)}" aria-label="Fotoğrafı büyüt"><img src="img/${esc(m.foto)}" alt="Fotoğraf"></button>`:`<span class="ph">${I.fot}</span>`}</div>`:`<div class="bal${ben?' ben':grp?' r-'+esc(m.k):''}">${esc(m.x)}</div>`;
+  const ic=m.konum?`<div class="bal konum${ben?' ben':''}"><span class="har"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="#E9D66B"/><circle cx="12" cy="10" r="2.6" fill="#1C1A10"/></svg></span><span class="kt">Konum</span></div>`:m.ses?`<div class="bal ses${ben?' ben':grp?' r-'+esc(m.k):''}${typeof m.ses==='string'?' cal':''}"${typeof m.ses==='string'?` data-ses="${esc(m.ses)}"`:''}><span class="oy"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span><span class="dal">${'<i></i>'.repeat(22)}</span>${m.sure?`<span class="sure">${esc(m.sure)}</span>`:''}${typeof m.ses==='string'&&m.x?`<span class="dok">${esc(m.x)}</span>`:''}</div>`:m.foto?`<div class="bal foto${ben?' ben':''}">${typeof m.foto==='string'?`<button class="buy" data-b="img/${esc(m.foto)}" aria-label="Fotoğrafı büyüt"><img src="img/${esc(m.foto)}" alt="Fotoğraf"></button>`:`<span class="ph">${I.fot}</span>`}</div>`:`<div class="bal${ben?' ben':grp?' r-'+esc(m.k):''}">${esc(m.x)}</div>`;
   const g=m.gor?`<div class="gor">Görüldü</div>`:'';
   return ad+al+(grp?`<div class="sira">${yeni?kav(m.k):'<span class="mav"></span>'}${ic}</div>`:ic)+g}).join('');
  $('sohbet').classList.toggle('kapali',!!s.kapali);
@@ -9247,6 +9256,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')BY.classList.remove(
 {let kod='';const N=$('gzn'),ci=()=>N.querySelectorAll('i').forEach((e,j)=>e.classList.toggle('d',j<kod.length));
 $('gzt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('gzs'))kod=kod.slice(0,-1);else if(kod.length<6)kod+=b.textContent;ci();
  if(kod.length===6){setTimeout(()=>{N.classList.remove('yan');void N.offsetWidth;N.classList.add('yan');kod='';ci()},180)}});}
+
+/* sesli mesaj */
+{const VA=new Audio();let VB=null;const PL='<svg width="14" height="14" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>',PA='<svg width="14" height="14" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
+const bit=()=>{if(VB){VB.classList.remove('oyn');VB.querySelector('.oy').innerHTML=PL}VB=null};
+VA.addEventListener('ended',bit);
+$('msj').addEventListener('click',e=>{const b=e.target.closest('.bal.ses.cal');if(!b)return;
+ if(VB===b){VA.pause();bit();return}bit();try{$('ses').pause()}catch(_){}VA.src=b.dataset.ses;VA.play().catch(()=>{});VB=b;b.classList.add('oyn');b.querySelector('.oy').innerHTML=PA});
+document.addEventListener('click',e=>{if(VB&&!e.target.closest('#msj')){VA.pause();bit()}},true);}
 
 /* galeri */
 let alb=0,lst=[];
