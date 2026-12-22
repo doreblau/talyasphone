@@ -685,6 +685,14 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 .bal.ses.cal{flex-wrap:wrap;cursor:pointer}.bal.ses .sure{font-size:13px;color:rgba(244,240,232,.7);font-variant-numeric:tabular-nums}
 .bal.ses .dok{flex-basis:100%;font-size:13.5px;line-height:18px;color:rgba(244,240,232,.75);padding:2px 0 0 4px}
 .bal.ses.oyn .dal i{background:#F4F0E8}.bal.ses.oyn .oy{background:rgba(255,255,255,.3)}
+.sfara{margin:8px 16px 4px;height:42px;border-radius:13px;background:#FFFFFF14;display:flex;align-items:center;gap:8px;padding:0 13px;color:var(--ink2);font-size:15.5px}.sfara svg{width:17px;height:17px}
+.sfbh{display:flex;align-items:center;justify-content:space-between;margin:20px 20px 10px}.sfbh h2{font-size:21px;font-weight:700}
+.sfgb{display:flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:16px;background:#FFFFFF1A;color:var(--ink);font-size:14px}.sfgb svg{width:15px;height:15px}
+.sfk{display:flex;flex-direction:column;gap:12px;padding:0 16px 20px}
+.sfc{display:block;width:100%;text-align:left;border-radius:18px;overflow:hidden;background:linear-gradient(#2C2C2E,#18181A);border:.5px solid var(--line)}
+.sfc img{width:100%;height:170px;object-fit:cover;display:block}.sfc .sfm{padding:11px 14px 13px}.sfc small{font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}.sfc b{display:block;font-size:17px;line-height:22px;margin-top:3px}.sfc em{display:block;font-style:normal;font-size:13.5px;color:var(--ink2);margin-top:4px}
+.mk{padding:6px 22px 40px;font-size:16.5px;line-height:25px}.mk .mkk{font-size:12px;letter-spacing:.08em;color:var(--ink2);text-transform:uppercase}.mk h1{font-size:27px;line-height:32px;margin:8px 0 10px;font-weight:700}.mk .mkg{width:calc(100% + 44px);margin:6px -22px 14px;height:220px;object-fit:cover;display:block}
+.mk .mko{font-style:italic;color:var(--ink2);margin-bottom:14px}.mk h3{font-size:18px;margin:18px 0 4px}.mk p{margin:0 0 12px}.mk ul{margin:0 0 12px;padding-left:20px}.mk li{margin:3px 0}.mk .mky{margin-top:18px;color:var(--ink2);font-style:italic}
 </style>
 </head>
 <body>
@@ -978,10 +986,21 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 <section class="scr amb" id="safari" aria-label="Safari geçmişi">
   <div class="sb"><span class="t">00:41</span><span class="ic"></span></div>
   <div class="nav"><button class="geri" data-git="ana"><svg class="l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Ana ekran</button></div>
-  <div class="kay">
+  <div class="kay" id="sfbas">
+    <div class="sfara"><svg class="l" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>Google'da ara veya adres gir</div>
+    <div class="sfbh"><h2>Son okunanlar</h2><button class="sfgb" id="sfgecb"><svg class="l" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Geçmiş</button></div>
+    <div class="sfk" id="sfk"></div>
+  </div>
+  <div class="kay" id="sfgec" hidden>
     <h1 class="bas">Geçmiş</h1>
     <div class="gg">Dün</div><div class="gk"><div class="gs"><span class="gt">04:42</span><span class="gm"><b>vokal katmanlama faz sorunu nasıl önlenir</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">04:38</span><span class="gm"><b>Çift vokal kayıtlarında zamanlama ve sağ sol dağılım</b><small>YouTube</small></span></div><div class="gs"><span class="gt">04:11</span><span class="gm"><b>yankı ön gecikme süresi hesaplama</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">03:56</span><span class="gm"><b>buzlu matcha latte tarifi</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">03:48</span><span class="gm"><b>İstanbul hava durumu yarın</b><small>Google Arama</small></span></div></div><div class="gg">Cumartesi</div><div class="gk"><div class="gs"><span class="gt">23:26</span><span class="gm"><b>Logic Pro Flex Pitch formant ayarı</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">23:19</span><span class="gm"><b>Logic Pro’da Flex Pitch kullanımı</b><small>Apple Destek</small></span></div><div class="gs"><span class="gt">22:57</span><span class="gm"><b>pop vokalde kompresör atak ve bırakma ayarı</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">21:14</span><span class="gm"><b>beyaz gömlekten fondöten lekesi nasıl çıkar</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">20:50</span><span class="gm"><b>pilates esneme hareketleri</b><small>YouTube</small></span></div></div><div class="gg">Önceki günler</div><div class="gk"><div class="gs"><span class="gt">16:32</span><span class="gm"><b>sahne içi kulaklık nasıl çalışır</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">16:18</span><span class="gm"><b>kayıt öncesi ses ısınma hareketleri</b><small>YouTube</small></span></div><div class="gs"><span class="gt">14:07</span><span class="gm"><b>104 bpm tempo hesaplama</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">12:41</span><span class="gm"><b>seramik kupa kahve lekesi nasıl çıkar</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">11:23</span><span class="gm"><b>kısa saç için toka modelleri</b><small>Pinterest</small></span></div></div><div class="gg">Geçen ay</div><div class="gk"><div class="gs"><span class="gt">04:58</span><span class="gm"><b>arsenik nedir</b><small>Google Arama</small></span></div><div class="gs"><span class="gt">04:56</span><span class="gm"><b>arseniğin sağlık üzerindeki etkileri</b><small>Google Arama</small></span></div></div>
   </div>
+  <button class="hb" data-git="ana" aria-label="Ana ekrana dön"><i></i></button>
+</section>
+<section class="scr amb" id="makale" aria-label="Makale">
+  <div class="sb"><span class="t">00:41</span><span class="ic"></span></div>
+  <div class="nav"><button class="geri" data-git="safari"><svg class="l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Safari</button></div>
+  <div class="kay"><article class="mk" id="mkic"></article></div>
   <button class="hb" data-git="ana" aria-label="Ana ekrana dön"><i></i></button>
 </section>
 <section class="scr amb" id="notlar" aria-label="Notlar">
@@ -9264,6 +9283,37 @@ VA.addEventListener('ended',bit);
 $('msj').addEventListener('click',e=>{const b=e.target.closest('.bal.ses.cal');if(!b)return;
  if(VB===b){VA.pause();bit();return}bit();try{$('ses').pause()}catch(_){}VA.src=b.dataset.ses;VA.play().catch(()=>{});VB=b;b.classList.add('oyn');b.querySelector('.oy').innerHTML=PA});
 document.addEventListener('click',e=>{if(VB&&!e.target.closest('#msj')){VA.pause();bit()}},true);}
+
+/* safari okuma */
+const MAK=[
+{k:'Kadans · Müzik · 9 Ekim 2024',g:'img/ig/mv01.jpg',b:'Hit’in Arkasındaki Denklem: Mavi Nasıl Yazıyor?',o:'Albüm künyelerinde tek kelimeyle geçiyor: Mavi. Ama son üç yılda listelerin üst sıralarına çıkan şarkıların şaşırtıcı bir kısmı onun masasından çıktı.',sure:'5 dk okuma',h:`<p>Bir şarkının neden akılda kaldığını sorduğunuzda çoğu söz yazarı “his” der. Mavi’nin şarkılarını inceleyen herkes ise başka bir kelimeye varıyor: <b>düzen</b>.</p>
+<p>Geçen yıl bir grup müzik araştırmacısı, Mavi imzalı otuz bir şarkıyı hece hece, ölçü ölçü çözümledi. Bulgular, yıllardır kulağımıza “sadece güzel” gelen şarkıların arkasında son derece hesaplı bir yapı olduğunu gösteriyor.</p>
+<h3>Hecelerin sayısı tesadüf değil</h3>
+<p>LUMEN’in <i>Paper Moon</i>’unda kıtalar giderek uzayan satırlarla kurulu. Hece sayıları 3, 5, 8 ve 13 diye ilerliyor; her sayı kendinden önceki iki sayının toplamı. Dinleyici bunu saymıyor ama hissediyor: şarkı her satırda biraz daha nefes alıyor, sonra nakarata düşüyor. Araştırmacılar aynı diziyi Ivy Hart’ın <i>Glasshouse</i>’unda da buldu, bu kez tersten, daralarak.</p>
+<h3>Nakarat neden “erken” geliyor?</h3>
+<p>Pop şarkılarında nakarat genelde 8 ya da 16 ölçünün sonunda gelir. Mavi’de ise sık sık 7. ya da 13. ölçüde giriyor. Kulak beklediği yerde değil de bir adım önce yakalandığı için o an daha güçlü kalıyor. VANTA’nın <i>Overdrive</i>’ı bunun en net örneği: nakarat, dinleyici hazır olmadan başlıyor ve bu yüzden insanlar şarkıyı baştan açıyor.</p>
+<h3>Doruk noktası hep aynı yerde</h3>
+<p>Belki de en çarpıcı bulgu şu: incelenen şarkıların çoğunda en yüksek nota, şarkının toplam süresinin yaklaşık yüzde 62’sine denk geliyor. Bu oran resimde ve mimaride “altın oran” olarak bilinir. Solène’in <i>Ninety Days</i>’inde son yükseliş saniyesi saniyesine bu noktada. Araştırmanın yazarlarından biri “Bunu bilerek mi yapıyor, yoksa kulağı mı bu kadar iyi, bilmiyoruz. İkisi de ürkütücü” diyor.</p>
+<h3>Kafiye örüntüsü kendini tekrar etmiyor</h3>
+<p>Mavi’nin sözlerinde kafiyeler bir döngüyle dönüyor, ama döngünün uzunluğu kıtanın uzunluğuyla örtüşmüyor. Sonuç: her kıta tanıdık geliyor ama hiçbiri bir öncekinin kopyası değil. Şarkıyı onuncu kez dinlerken bile yeni bir şey fark etmenizin sebebi bu.</p>
+<h3>Herkes onunla çalışmak istiyor</h3>
+<p>Sektörde onunla çalışmak için sıra olduğu biliniyor. Bir yapımcı, adını vermemek şartıyla durumu şöyle anlatıyor: “Bir şarkı getiriyorsun, iki satırını değiştiriyor, şarkı başka bir şeye dönüşüyor. Neden o iki satır olduğunu sorsan tablo çiziyor.”</p>
+<p>Mavi röportaj vermiyor, sahneye çıkmıyor. Adını bilmek için künyeyi açıp okumanız gerekiyor.</p>
+<p>Belki de şarkılarının bu kadar kusursuz durmasının sebebi bu: onları yazan kişi hiç ortada görünmüyor, sadece hesap görünüyor.</p>
+<p class="mky">— Noa Lindqvist</p>`},
+{k:'Ansiklopedi',g:'img/g/a01.jpg',b:'Aren',o:'UMBRA bünyesinde solo çalışan şarkıcı, söz yazarı ve performans sanatçısı.',sure:'Sanatçı',h:`<p><b>Aren</b>, UMBRA bünyesinde solo çalışan şarkıcı, söz yazarı ve performans sanatçısı. Kuşağının en çok dinlenen solo erkek sanatçılarından biri olarak gösteriliyor. Instagram’da 21 milyon takipçisi var.</p>
+<h3>Kariyer</h3>
+<p>UMBRA’nın zorlu stajyerlik sürecinden çıktı ve çıkış şarkısı <i>Afterglow</i> ilk haftasında listelerin zirvesine yerleşti. İkinci yılında yayımladığı <i>Velvet Ruin</i> albümüyle geniş kitlelere ulaştı. Sahne performansları ve kendine has vokal tonuyla “kuşağının sesi” olarak anılıyor.</p>
+<h3>Öne çıkan şarkıları</h3>
+<ul><li><i>Afterglow</i> (çıkış şarkısı)</li><li><i>Velvet Ruin</i></li><li><i>Gravity Lies</i></li><li><i>Burn Slow</i></li><li><i>Midnight Static</i></li><li><i>COLLIDE</i> (en son çıkan şarkısı)</li></ul>
+<h3>Ödüller</h3>
+<ul><li><b>Aurum Music Awards:</b> Yılın Sanatçısı (2 kez), Yılın Şarkısı (<i>Velvet Ruin</i>), En İyi Erkek Solo (3 kez)</li><li><b>Stellar Awards:</b> Daesang (Büyük Ödül), En İyi Performans</li><li><b>Crown Music Festival:</b> Yılın Albümü (<i>Velvet Ruin</i>)</li><li><b>Starlight Asia Awards:</b> Asya’nın En Popüler Sanatçısı</li><li>Müzik programlarında 40’tan fazla birincilik</li></ul>
+<h3>Konserler</h3>
+<p>İlk dünya turnesi <i>Velvet Ruin Tour</i> 14 şehirde kapalı gişe oynadı.</p>`}];
+$('sfk').innerHTML=MAK.map((m,i)=>`<button class="sfc" data-mk="${i}"><img src="${m.g}" alt=""><span class="sfm"><small>${esc(m.k)}</small><b>${esc(m.b)}</b><em>${esc(m.sure)}</em></span></button>`).join('');
+$('sfk').addEventListener('click',e=>{const b=e.target.closest('[data-mk]');if(!b)return;const m=MAK[+b.dataset.mk];$('mkic').innerHTML=`<div class="mkk">${esc(m.k)}</div><h1>${esc(m.b)}</h1><img class="mkg" src="${m.g}" alt=""><p class="mko">${esc(m.o)}</p>${m.h}`;git('makale');$('mkic').parentNode.scrollTop=0});
+$('sfgecb').onclick=()=>{$('sfbas').hidden=true;$('sfgec').hidden=false;$('sfgec').scrollTop=0};
+document.querySelector('#safari .geri').addEventListener('click',e=>{if(!$('sfgec').hidden){e.stopImmediatePropagation();e.preventDefault();$('sfgec').hidden=true;$('sfbas').hidden=false}},true);
 
 /* galeri */
 let alb=0,lst=[];
