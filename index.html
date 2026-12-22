@@ -660,9 +660,41 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 .not li.ok2 span{text-decoration:line-through;color:var(--ink2)}
 .not p{font-size:15px;line-height:21px;color:#E4E0D7}
 @media(prefers-reduced-motion:reduce){.scr,.nk{transition:none;animation:none}}
+
+/* yardım çubuğu (telefon dışında) */
+#yrd{position:fixed;z-index:50;display:flex;gap:8px;font:600 14px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+#yrd button{white-space:nowrap;flex:none;display:flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:20px;background:rgba(40,40,44,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:#EDE6DA;border:.5px solid rgba(255,255,255,.14);cursor:pointer}
+#yrd button:hover{background:rgba(60,60,66,.8)}
+#yrd svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#yrd #ysor{width:40px;padding:0;justify-content:center;font-size:17px}
+@media (min-width:700px){#yrd{right:28px;top:50%;transform:translateY(-50%);flex-direction:column;align-items:stretch}}
+@media (max-width:699px){#tel{top:calc(50% - 34px)!important}#yrd{left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 14px)}}
+#yrdp{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .2s}
+#yrdp.on{opacity:1;pointer-events:auto}
+#yrdp .k{max-width:360px;width:100%;background:rgba(28,28,32,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:.5px solid rgba(255,255,255,.14);border-radius:22px;padding:22px 22px 16px;color:#EDE6DA;font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+#yrdp h3{margin:0 0 12px;font-size:19px}
+#yrdp ul{margin:0;padding:0;list-style:none}#yrdp li{padding:7px 0;border-top:.5px solid rgba(255,255,255,.1)}#yrdp li:first-child{border-top:0}
+#yrdp b{color:#fff}
+#yrdp .kp{margin-top:14px;width:100%;height:42px;border-radius:12px;background:#EDE6DA;color:#111;font-weight:600;border:0;cursor:pointer}
 </style>
 </head>
 <body>
+<div id="yrd" aria-label="Gezinme yardımı">
+  <button id="ygeri" aria-label="Geri"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Geri</button>
+  <button id="yana" aria-label="Ana ekran"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Ana ekran</button>
+  <button id="ysor" aria-label="Nasıl gezilir?">?</button>
+</div>
+<div id="yrdp" role="dialog" aria-label="Nasıl gezilir?"><div class="k">
+  <h3>Nasıl gezilir?</h3>
+  <ul>
+    <li><b>Kilidi açmak:</b> ekrandaki “Açmak için yukarı kaydır” yazısına dokun.</li>
+    <li><b>Ana ekrana dönmek:</b> telefonun en altındaki ince çizgiye dokun ya da <b>Ana ekran</b> butonuna bas.</li>
+    <li><b>Geri gitmek:</b> sol üstteki ‹ okuna dokun ya da <b>Geri</b> butonuna bas.</li>
+    <li><b>Bildirimler:</b> ana ekranda telefonun en üstünden aşağı çek.</li>
+    <li><b>Fotoğraflar:</b> dokununca büyür, tekrar dokununca kapanır.</li>
+  </ul>
+  <button class="kp" id="yrdk">Anladım</button>
+</div></div>
 <div id="tel">
 
 <div id="bm" aria-label="Bildirim Merkezi" role="dialog">
@@ -4409,7 +4441,7 @@ document.querySelectorAll('.sb .ic').forEach(e=>e.innerHTML=ikn);
 
 
 /* telefonu pencereye sığdır */
-const sigdir=()=>{const t=$('tel');if(innerWidth<=500){t.style.zoom='';return}const k=Math.min(1,(innerHeight-28)/844,(innerWidth-28)/390);t.style.zoom=k<1?k.toFixed(3):''};
+const sigdir=()=>{const t=$('tel');if(innerWidth<=500){t.style.zoom='';return}const yan=innerWidth>=700;const k=Math.min(1,(innerHeight-28-(yan?0:76))/844,(innerWidth-(yan?360:28))/390);t.style.zoom=k<1?k.toFixed(3):''};
 addEventListener('resize',sigdir);sigdir();
 
 /* takvim widget: Aralık 2026, 1'i Salı */
@@ -4578,6 +4610,15 @@ window.addEventListener('pointerup',e=>{if(bY===null)return;const d=e.clientY-bY
 
 /* foto büyüt */
 const BY=$('buyut');
+/* yardım çubuğu */
+{const gor=el=>{if(!el||!el.getClientRects().length)return false;const r=el.getBoundingClientRect();if(!r.width||!r.height)return false;const h=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return !!h&&(h===el||el.contains(h))};
+ const ust=()=>{if(BM.classList.contains('on')){bmKapa();return true}if(BY.classList.contains('on')){BY.click();return true}const sh=[...document.querySelectorAll('.sht')].find(x=>getComputedStyle(x).opacity>0.5);if(sh){sh.click();return true}return false};
+ const ana=()=>{if(ust())return;if(cur==='kilit'){$('ac').click();return}const a=document.querySelector('.scr.on');const hb=a&&[...a.querySelectorAll('.hb')].find(gor);if(hb){hb.click();return}git('ana')};
+ const geri=()=>{if(ust())return;if(cur==='kilit'||cur==='ana')return;const a=document.querySelector('.scr.on');const c=a?[...a.querySelectorAll('.geri,.gr,.geri2,[aria-label="Geri"],[aria-label="Kapat"]')].filter(gor):[];const b=c.find(x=>x.dataset.git!=='ana')||c[0];b?b.click():ana()};
+ $('ygeri').onclick=geri;$('yana').onclick=ana;
+ $('ysor').onclick=()=>$('yrdp').classList.add('on');$('yrdk').onclick=()=>$('yrdp').classList.remove('on');
+ $('yrdp').onclick=e=>{if(e.target.id==='yrdp')$('yrdp').classList.remove('on')};}
+
 $('msj').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(!b)return;BY.querySelector('img').src=b.dataset.b;BY.classList.add('on')});
 
 
@@ -4921,6 +4962,6 @@ $('mzkar').onclick=()=>{$('mzkar').classList.toggle('on');$('mkar').click()};
 const h=location.hash.slice(1);if(h&&$(h)&&h!=='gv'&&h!=='sohbet')git(h);
 }
 </script>
-<script>(function(){const t=document.getElementById('tel');function sig(){const w=innerWidth,h=innerHeight,m=w<500;const k=Math.min(1,(w-(m?20:40))/414,(h-(m?96:40))/868);t.style.transform='translate(-50%,-50%)'+(k<1?' scale('+k+')':'');}addEventListener('resize',sig);addEventListener('orientationchange',()=>setTimeout(sig,200));sig();})();</script>
+<script>(function(){const t=document.getElementById('tel');function sig(){const w=innerWidth,h=innerHeight,m=w<500;const k=Math.min(1,(w-(m?20:40))/414,(h-(m?170:40))/868);t.style.transform='translate(-50%,-50%)'+(k<1?' scale('+k+')':'');}addEventListener('resize',sig);addEventListener('orientationchange',()=>setTimeout(sig,200));sig();})();</script>
 </body>
 </html>
