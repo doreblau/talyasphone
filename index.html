@@ -676,6 +676,12 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 #yrdp ul{margin:0;padding:0;list-style:none}#yrdp li{padding:7px 0;border-top:.5px solid rgba(255,255,255,.1)}#yrdp li:first-child{border-top:0}
 #yrdp b{color:#fff}
 #yrdp .kp{margin-top:14px;width:100%;height:42px;border-radius:12px;background:#EDE6DA;color:#111;font-weight:600;border:0;cursor:pointer}
+#gizli{background:#050506}.gzk{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-bottom:40px}
+.gzkil{width:30px;height:30px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.gzb{font-size:17px;color:var(--ink)}.gzn{display:flex;gap:14px}.gzn i{width:12px;height:12px;border-radius:50%;border:1.3px solid #F1EDE4AA}.gzn i.d{background:#F1EDE4}
+.gzn.yan{animation:gzy .4s}@keyframes gzy{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+.gzt{display:grid;grid-template-columns:repeat(3,74px);gap:16px 22px;margin-top:22px}.gzt button{width:74px;height:74px;border-radius:50%;background:#FFFFFF1F;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-size:30px;font-weight:300;color:var(--ink)}.gzt .gzs{background:none;font-size:22px}
+.gzl{background:linear-gradient(160deg,#1B1B1D,#000);color:#F1EDE4;box-shadow:inset 0 0 0 .5px #FFFFFF26}
 </style>
 </head>
 <body>
@@ -875,6 +881,16 @@ h1,h2,.bas,.saat,#kilit .saat,#bm .saat{letter-spacing:-.03em}
 </section>
 
 <!-- HAVA -->
+<section class="scr" id="gizli" aria-label="Kilitli uygulama">
+  <div class="sb"><span class="t">00:41</span><span class="ic"></span></div>
+  <div class="gzk">
+    <svg class="gzkil" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+    <p class="gzb">Şifreyi gir</p>
+    <div class="gzn" id="gzn"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="gzt" id="gzt"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button><button>7</button><button>8</button><button>9</button><span></span><button>0</button><button class="gzs" aria-label="Sil">⌫</button></div>
+  </div>
+  <button class="hb" data-git="ana" aria-label="Ana ekrana dön"><i></i></button>
+</section>
 <section class="scr" id="hava" aria-label="Hava Durumu">
   <div class="sb"><span class="t">00:41</span><span class="ic"></span></div>
   <div class="kay hvk" id="hvic"></div>
@@ -1009,7 +1025,7 @@ const SARKI=[
 const ALBUM=[
  {ad:'Talya',fot:['g/t01.jpg','g/t02.jpg','g/t03.jpg','g/t04.jpg','g/t05.jpg','g/t06.jpg','g/t07.jpg','g/t08.jpg','g/t09.jpg','g/t10.jpg','g/t11.jpg','g/t12.jpg','g/t13.jpg']},
  {ad:'MUTE',fot:['g/m01.jpg','g/m12.jpg','g/m02.jpg','g/m03.jpg','g/m10.jpg','g/m04.jpg','g/m05.jpg','g/m14.jpg','g/m06.jpg','g/m07.jpg','g/m11.jpg','g/m08.jpg','g/m09.jpg','g/m13.jpg']},
- {ad:'DRAMA',fot:['g/d03.jpg','g/d05.jpg','g/d09.jpg','g/d10.jpg','g/d11.jpg','g/d12.jpg','g/d13.jpg','g/d14.jpg','g/d15.jpg','g/d16.jpg']},
+ {ad:'Son Silinenler',fot:['g/d03.jpg','g/d05.jpg','g/d09.jpg','g/d10.jpg','g/d11.jpg','g/d12.jpg','g/d13.jpg','g/d14.jpg','g/d15.jpg','g/d16.jpg']},
  {ad:'Aren',fot:['g/a01.jpg','g/a02.jpg','g/a03.jpg','g/a04.jpg','g/a05.jpg','g/a06.jpg']},
 ];
 const SOHBET=[
@@ -2007,6 +2023,81 @@ const SOHBET=[
 "x": "İyi geceler, Talya."
 },
 {
+"t": "Çarşamba 9 Aralık 22:15"
+},
+{
+"k": "ben",
+"x": "Bugün Tati'ye neden \"bir daha\" dedin? Doğru girmişti"
+},
+{
+"k": "Mavi",
+"x": "Doğru girdiğini ben de duydum. Şans mıydı, gerçekten oturdu mu, onu görmek istedim"
+},
+{
+"k": "ben",
+"x": "Ne çıktı peki?"
+},
+{
+"k": "Mavi",
+"x": "İkincisinde de aynı yerden girdi, hem de daha rahat. Yani şans değilmiş"
+},
+{
+"k": "ben",
+"x": "Bunu ona söyledin mi?"
+},
+{
+"k": "Mavi",
+"x": "Söylemedim. Provadan sonra herkes dağıldı, fırsat olmadı"
+},
+{
+"k": "ben",
+"x": "Söylesen iyi olurdu bence. Gece bana yazdı, iyi bir grup muyuz diye sordu"
+},
+{
+"k": "Mavi",
+"x": "Sen ne cevap verdin?"
+},
+{
+"k": "ben",
+"x": "Evet dedim. Karel'e sorsa \"henüz değiliz\" dermiş"
+},
+{
+"k": "Mavi",
+"x": "İkiniz de haklısınız aslında"
+},
+{
+"k": "ben",
+"x": "İkisi birden nasıl doğru oluyor?"
+},
+{
+"k": "Mavi",
+"x": "Tati'nin şu an duyması gereken şey evet. Karel'in kendine söylemesi gereken şey henüz. İkisi de aynı yere gidiyor sadece farklı hızda"
+},
+{
+"k": "ben",
+"x": "Sence biz neredeyiz?"
+},
+{
+"k": "Mavi",
+"x": "Bir hafta daha çalışalım, sonra sana daha düzgün bir cevap veririm"
+},
+{
+"k": "ben",
+"x": "Tati'ye de söyle ama, unutma"
+},
+{
+"k": "Mavi",
+"x": "Unutmam. Yarın provadan önce söyleyeceğim, sonra değil"
+},
+{
+"k": "ben",
+"x": "Neden önce?"
+},
+{
+"k": "Mavi",
+"x": "Önce duyarsa ona güvenerek girer. Sonra duyarsa sadece sevinir, o da güzel ama işe yaramaz"
+},
+{
 "t": "Perşembe 10 Aralık 14:20"
 },
 {
@@ -2442,6 +2533,61 @@ const SOHBET=[
 "x": "Telefonu bırak, Talya."
 },
 {
+"t": "Pazartesi 14 Aralık 22:50"
+},
+{
+"k": "Mavi",
+"x": "Mutfakta tezgâhın üstünde bir saksı duruyor, senin mi?"
+},
+{
+"k": "ben",
+"x": "Tati'nin. Bana getirmiş ama sürpriz diye saklıyor, gece kapıma bırakacakmış"
+},
+{
+"k": "Mavi",
+"x": "Tamam, o zaman görmemiş gibi yapıyorum"
+},
+{
+"k": "ben",
+"x": "Sen bunu iyi yaparsın zaten"
+},
+{
+"k": "Mavi",
+"x": "Neyi?"
+},
+{
+"k": "ben",
+"x": "Bilmiyormuş gibi yapmayı. Bugün ne kadar telefona baktığımı biliyorsun mesela"
+},
+{
+"k": "Mavi",
+"x": "Biliyorum, evet"
+},
+{
+"k": "ben",
+"x": "Ama hiçbir şey demedin"
+},
+{
+"k": "Mavi",
+"x": "Bugün söylemek istemedim. Söyleseydim bırakmazdın, sadece benim yanımda bakmazdın. Öyle olsun istemedim"
+},
+{
+"k": "ben",
+"x": "Haklısın galiba"
+},
+{
+"k": "Mavi",
+"x": "Yarın provaya gel, ama gelmek istemezsen de sorun değil. Sadece bana haber ver, kimse seni beklemesin"
+},
+{
+"k": "ben",
+"x": "Gelirim"
+},
+{
+"k": "Mavi",
+"x": "Tamam. İyi geceler Talya, biraz uyumaya çalış"
+},
+{
 "t": "Salı 15 Aralık 21:30"
 },
 {
@@ -2750,6 +2896,278 @@ const SOHBET=[
 {
 "k": "Mavi",
 "x": "Biliyorum. Bırak artık, Talya."
+},
+{
+"t": "Perşembe 17 Aralık 13:10"
+},
+{
+"k": "Mavi",
+"x": "Bugün ikinci kıtayı sen söylemek ister misin?"
+},
+{
+"k": "ben",
+"x": "Tati'nin kısmını mı?"
+},
+{
+"k": "Mavi",
+"x": "Hayır, benim kısmımı"
+},
+{
+"k": "ben",
+"x": "Neden? Daha önce hiç kısmını vermedin"
+},
+{
+"k": "Mavi",
+"x": "Kaç gündür o satırları söylüyorum ama sesimde durmuyor. Seninkinde duracak gibi geliyor"
+},
+{
+"k": "ben",
+"x": "Yani yanlış mı yazdın?"
+},
+{
+"k": "Mavi",
+"x": "Satırlar doğru bence. Sadece yanlış kişiye yazmışım"
+},
+{
+"k": "ben",
+"x": "Deneyelim o zaman. Beğenmezsem söylerim ama"
+},
+{
+"k": "Mavi",
+"x": "Söylersin, biliyorum. Zaten o yüzden sana soruyorum"
+},
+{
+"k": "ben",
+"x": "Bunu benim için mi yapıyorsun Mavi?"
+},
+{
+"k": "Mavi",
+"x": "Şarkı için yapıyorum"
+},
+{
+"k": "ben",
+"x": "Peki"
+},
+{
+"k": "Mavi",
+"x": "Ama şarkı için olması senin için olmadığı anlamına gelmiyor"
+},
+{
+"t": "Perşembe 17 Aralık 19:45"
+},
+{
+"k": "ben",
+"x": "Söyledim. Sen yoktun ama kaydettik"
+},
+{
+"k": "Mavi",
+"x": "Kaydı dinledim, iki kere"
+},
+{
+"k": "ben",
+"x": "Ve?"
+},
+{
+"k": "Mavi",
+"x": "Bence kalsın. Artık o kıta senin"
+},
+{
+"k": "ben",
+"x": "Bu kadar mı diyeceksin?"
+},
+{
+"k": "Mavi",
+"x": "Üçüncü satırda sesini alçaltmışsın, ben orada hep yükseltiyordum. Seninki daha doğru, sözün anlamı ancak öyle çıkıyor"
+},
+{
+"k": "ben",
+"x": "Bilerek alçalttım"
+},
+{
+"k": "Mavi",
+"x": "Biliyorum. Nefesini önceden almışsın, kayıtta duyuluyor"
+},
+{
+"k": "ben",
+"x": "Hâlâ nefesimi mi dinliyorsun?"
+},
+{
+"k": "Mavi",
+"x": "Kayıtta en çok o duyuluyor Talya, dinlememek zor"
+},
+{
+"k": "ben",
+"x": "Karel'e söyleme, kahve çekirdeği gibi saymaya başlar"
+},
+{
+"k": "Mavi",
+"x": "Söylemem, merak etme"
+},
+{
+"t": "Cuma 18 Aralık 23:55"
+},
+{
+"k": "ben",
+"x": "Belgeselde bir saat aynı buza baktın"
+},
+{
+"k": "Mavi",
+"x": "Kırk yedi dakika baktım aslında"
+},
+{
+"k": "ben",
+"x": "Bunu Karel'den mi öğrendin?"
+},
+{
+"k": "Mavi",
+"x": "Hayır, ben de saydım. Tati'nin başı Karel'in omzuna düştüğü andan itibaren"
+},
+{
+"k": "ben",
+"x": "Sen de mi fark ettin?"
+},
+{
+"k": "Mavi",
+"x": "Karel o kadar dikkatli nefes alıyordu ki fark etmemek zordu"
+},
+{
+"k": "ben",
+"x": "Ona bir şey diyecek misin?"
+},
+{
+"k": "Mavi",
+"x": "Hayır, bence kendisi biliyor. Benim söylememe gerek yok"
+},
+{
+"k": "ben",
+"x": "Defterine ne yazıyordun peki?"
+},
+{
+"k": "Mavi",
+"x": "Bir satır yazdım sadece"
+},
+{
+"k": "ben",
+"x": "Buzlarla ilgili mi?"
+},
+{
+"k": "Mavi",
+"x": "Pek değil. Bir şeyin yavaş yavaş eridiğini görüp kimsenin onu durdurmaya çalışmamasıyla ilgili"
+},
+{
+"k": "ben",
+"x": "Güzelmiş"
+},
+{
+"k": "Mavi",
+"x": "Henüz değil, ama olacak"
+},
+{
+"k": "ben",
+"x": "Bitince?"
+},
+{
+"k": "Mavi",
+"x": "Bitince ilk sen dinleyeceksin, söz vermiştim"
+},
+{
+"k": "ben",
+"x": "Unutmamışsın"
+},
+{
+"k": "Mavi",
+"x": "Sana verdiğim sözleri unutmuyorum"
+},
+{
+"t": "Cumartesi 19 Aralık 12:30"
+},
+{
+"k": "ben",
+"x": "Sabah o videoyu çekmeseydin ne olacaktı sence?"
+},
+{
+"k": "Mavi",
+"x": "Karel stüdyoya dönecekti, Tati de çantasını dördüncü kez boşaltacaktı herhalde"
+},
+{
+"k": "ben",
+"x": "Prova çıkışlarını neden çekiyorsun ki?"
+},
+{
+"k": "Mavi",
+"x": "Konuşurken sesimin nasıl çıktığını dinlemek için. Şarkı söylerken kendimi duyuyorum ama konuşurken duymuyorum"
+},
+{
+"k": "ben",
+"x": "Nasılmış peki?"
+},
+{
+"k": "Mavi",
+"x": "Düz, her zamanki gibi"
+},
+{
+"k": "ben",
+"x": "Bunu zaten biliyordun"
+},
+{
+"k": "Mavi",
+"x": "Biliyordum, ama yine de bakıyorum. Belki bir gün değişir"
+},
+{
+"k": "ben",
+"x": "Sabahki toplantı neydi?"
+},
+{
+"k": "Mavi",
+"x": "Eski bir şarkının künyesinde adım yanlış yazılmış, onu düzelttirmeye gittim"
+},
+{
+"k": "ben",
+"x": "Düzelttiler mi?"
+},
+{
+"k": "Mavi",
+"x": "Düzelteceklerini söylediler"
+},
+{
+"k": "ben",
+"x": "Tamam"
+},
+{
+"k": "Mavi",
+"x": "Karel son günlerde her şeye \"tamam\" dediğini söyledi"
+},
+{
+"k": "ben",
+"x": "Ne yapayım, hayır mı diyeyim?"
+},
+{
+"k": "Mavi",
+"x": "Bir kere de, nasıl hissettirdiğine bak"
+},
+{
+"k": "ben",
+"x": "Hayır"
+},
+{
+"k": "Mavi",
+"x": "Neye hayır?"
+},
+{
+"k": "ben",
+"x": "Bilmiyorum, sadece denedim"
+},
+{
+"k": "Mavi",
+"x": "Nasıldı?"
+},
+{
+"k": "ben",
+"x": "İyiydi aslında"
+},
+{
+"k": "Mavi",
+"x": "O zaman arada bir de, sana iyi geliyor"
 },
 {
 "t": "Pazar 20 Aralık 13:20"
@@ -8587,7 +9005,7 @@ let y0=null;$('kilit').addEventListener('pointerdown',e=>y0=e.clientY);$('kilit'
 
 /* ana ekran */
 const APP=[['telefon','Telefon','tlf','<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>',0],['mesajlar','Mesajlar','kahve',I.msj,0],['galeri','Fotoğraflar','kemik',I.fot,0],['muzik','Müzik','grafit',I.muz,0],['notlar','Notlar','sari',I.not,0],['insta','Kadraj','ig','<svg class="l" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><circle cx="12" cy="12" r="3.2"/></svg>',0],['yanki','Yankı','siyah','<svg class="l" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg>',0],['safari','Safari','grafit','<svg class="l" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',0]];
-const APP2=[['saatapp','Saat','grafit','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F1EDE4"/><path d="M12 6.5V12l3.8 2.2" fill="none" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/><path d="M12 12 8.5 16" stroke="#C9A63A" stroke-width="1.1" stroke-linecap="round"/><circle cx="12" cy="12" r="1.2" fill="#C9A63A"/></svg>',0],['takvim','Takvim','kemik','<span class="tkik"><small>PZT</small><b>21</b></span>',0],['hava','Hava','hvik','<svg viewBox="0 0 24 24"><circle cx="8.5" cy="8.5" r="3.2" fill="#E9D66B"/><path d="M8 19h9.5a3.7 3.7 0 0 0 .4-7.4A5.4 5.4 0 0 0 7.5 12.6 3.3 3.3 0 0 0 8 19z" fill="#F1EDE4"/></svg>',0]];
+const APP2=[['saatapp','Saat','grafit','<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#F1EDE4"/><path d="M12 6.5V12l3.8 2.2" fill="none" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/><path d="M12 12 8.5 16" stroke="#C9A63A" stroke-width="1.1" stroke-linecap="round"/><circle cx="12" cy="12" r="1.2" fill="#C9A63A"/></svg>',0],['takvim','Takvim','kemik','<span class="tkik"><small>PZT</small><b>21</b></span>',0],['hava','Hava','hvik','<svg viewBox="0 0 24 24"><circle cx="8.5" cy="8.5" r="3.2" fill="#E9D66B"/><path d="M8 19h9.5a3.7 3.7 0 0 0 .4-7.4A5.4 5.4 0 0 0 7.5 12.6 3.3 3.3 0 0 0 8 19z" fill="#F1EDE4"/></svg>',0],['gizli','ksjnıuahodjpkasdas','gzl','<svg class="l" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',0]];
 const appH=a=>`<button class="app" data-git="${a[0]}"><span class="ico ${a[2]}">${a[3]}</span>${a[4]?`<b class="roz">${a[4]}</b>`:''}<span>${a[1]}</span></button>`;
 $('appler').innerHTML=APP.map(appH).join('');$('dock').innerHTML=['telefon','safari','mesajlar','muzik'].map(id=>appH(APP.find(a=>a[0]===id))).join('');
 
@@ -8824,6 +9242,11 @@ $('ighb').onclick=()=>{$('igyor').classList.remove('on');git('ana')};
 igEv();
 BY.addEventListener('click',()=>BY.classList.remove('on'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')BY.classList.remove('on')});
+
+/* gizli */
+{let kod='';const N=$('gzn'),ci=()=>N.querySelectorAll('i').forEach((e,j)=>e.classList.toggle('d',j<kod.length));
+$('gzt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('gzs'))kod=kod.slice(0,-1);else if(kod.length<6)kod+=b.textContent;ci();
+ if(kod.length===6){setTimeout(()=>{N.classList.remove('yan');void N.offsetWidth;N.classList.add('yan');kod='';ci()},180)}});}
 
 /* galeri */
 let alb=0,lst=[];
